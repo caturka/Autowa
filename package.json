@@ -1,0 +1,19 @@
+{
+  "name": "king-bangcats",
+  "version": "4.1.0",
+  "description": "King Bangcats - WhatsApp Bot by Catur K.A",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.18",
+    "pino": "^9.3.2",
+    "qrcode-terminal": "^0.12.0",
+    "node-fetch": "^2.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,16 @@
+services:
+    - type: web
+    name: king-bangcats
+    env: node
+    plan: free
+    buildCommand: pip install yt-dlp && npm install
+    startCommand: node index.js
+    envVars:
+            - key: NODE_ENV
+        value: production
+            - key: OWNER_NUMBER
+        value: 62895631966911
+            - key: PAIR_NUMBER
+        value: 6288816863236
+            - key: GEMINI_API_KEY
+        sync: false
